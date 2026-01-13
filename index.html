@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Home | Monitoring Suhu dan Kelembaban Kabupaten Ciamis</title>
+  </head>
+  <body>
+    <div class="container">
+      <aside id="sidebar">
+        <div class="sidebar-head">
+          <div class="sidebar-title">
+            <button id="toggle-btn">☰</button>
+            <h2>My WebGIS</h2>
+          </div>
+          <div class="sidebar-subtitle">
+            <p>Sistem Monitoring Suhu dan Kelembaban di Kabupaten Ciamis</p>
+          </div>
+        </div>
+        <ul>
+          <li>
+            <a href="index.html">🏠<span class="nav-labels">Home</span></a>
+          </li>
+          <li>
+            <a href="maps.html">🗺️<span class="nav-labels">Maps</span></a>
+          </li>
+          <li>
+            <a href="about.html">👤<span class="nav-labels">About</span></a>
+          </li>
+        </ul>
+      </aside>
+      <main>
+        <section class="hero">
+          <div class="overlay"></div>
+          <div class="hero-content">
+            <h1>Monitoring Suhu dan Kelembaban</h1>
+            <p class="subtitle">
+              Solusi berbasis teknologi untuk Kabupaten Ciamis menggunakan QGIS
+              dan IoT.
+            </p>
+            <a href="maps.html" class="cta-button">Lihat Peta</a>
+          </div>
+        </section>
+        <section class="sensors">
+          <h2>Sensor yang Digunakan</h2>
+          <div class="sensor-list">
+            <div class="sensor-item">
+              <img
+                src="https://tokoteknologi.co.id/resources/image/18/c1/f.jpg"
+                alt="DHT22"
+                class="sensor-icon"
+              />
+              <h3>DHT22</h3>
+              <p>Sensor untuk memantau suhu dan kelembaban secara akurat.</p>
+            </div>
+            <div class="sensor-item">
+              <img
+                src="https://tokoteknologi.co.id/resources/image/18/bf/6.jpg"
+                alt="GPS NEO 6M"
+                class="sensor-icon"
+              />
+              <h3>GPS NEO 6M</h3>
+              <p>Sensor GPS untuk menentukan lokasi dengan presisi tinggi.</p>
+            </div>
+            <div class="sensor-item">
+              <img
+                src="https://raharja.ac.id/wp-content/uploads/2021/11/ESP32-Module.png"
+                alt="ESP32"
+                class="sensor-icon"
+              />
+              <h3>ESP32</h3>
+              <p>Microcontroller untuk pengelolaan data dan komunikasi IoT.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="monitoring-points">
+          <h2>Titik Pemantauan</h2>
+          <div class="monitoring-cards">
+            <div class="card">
+              <img
+                src="images/image1.png"
+                alt="Titik 1"
+                class="stasiun-thumbnail"
+              />
+              <h3>Titik 1: <span id="residental1">Loading...</span></h3>
+              <div class="point-contents">
+                <div class="point-coordinate">
+                  <p>Latitude: <span id="lat1">-</span></p>
+                  <p>Longitude: <span id="long1">-</span></p>
+                </div>
+                <a class="gotomaps" target="_blank" href="#" id="go-to-maps1"
+                  >🗺️</a
+                >
+              </div>
+            </div>
+
+            <div class="card">
+              <img
+                src="images/image2.png"
+                alt="Titik 2"
+                class="stasiun-thumbnail"
+              />
+              <h3>Titik 2: <span id="residental2">Loading...</span></h3>
+              <div class="point-contents">
+                <div class="point-coordinate">
+                  <p>Latitude: <span id="lat2">-</span></p>
+                  <p>Longitude: <span id="long2">-</span></p>
+                </div>
+                <a class="gotomaps" target="_blank" href="#" id="go-to-maps2"
+                  >🗺️</a
+                >
+              </div>
+            </div>
+
+            <div class="card">
+              <img
+                src="images/image3.png"
+                alt="Titik 3"
+                class="stasiun-thumbnail"
+              />
+              <h3>Titik 3: <span id="residental3">Loading...</span></h3>
+              <div class="point-contents">
+                <div class="point-coordinate">
+                  <p>Latitude: <span id="lat3">-</span></p>
+                  <p>Longitude: <span id="long3">-</span></p>
+                </div>
+                <a class="gotomaps" target="_blank" href="#" id="go-to-maps3"
+                  >🗺️</a
+                >
+              </div>
+            </div>
+
+            <div class="card">
+              <img
+                src="images/image1.png"
+                alt="Titik 4"
+                class="stasiun-thumbnail"
+              />
+              <h3>Titik 4: <span id="residental4">Loading...</span></h3>
+              <div class="point-contents">
+                <div class="point-coordinate">
+                  <p>Latitude: <span id="lat4">-</span></p>
+                  <p>Longitude: <span id="long4">-</span></p>
+                </div>
+                <a class="gotomaps" target="_blank" href="#" id="go-to-maps4"
+                  >🗺️</a
+                >
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="location">
+          <h2>Lokasi Pusat Penelitian</h2>
+          <div class="location-content">
+            <div class="map-container">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d126715.35246726884!2d108.261893!3d-7.327521!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e6f7d0a6a0e69df%3A0x3015763a2327770!2sKabupaten%20Ciamis%2C%20Jawa%20Barat!5e0!3m2!1sid!2sid!4v1700000000000!5m2!1sid!2sid"
+                width="100%"
+                height="450"
+                style="border: 0"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
+            </div>
+            <div class="contact-info">
+              <div>
+                <h3>Kabupaten Ciamis</h3>
+                <p>
+                  <strong>Alamat:</strong> Jl. Jend. Sudirman No.1, Kertasari,
+                  Kec. Ciamis, Kabupaten Ciamis, Jawa Barat 46213
+                </p>
+                <p><strong>Email:</strong> info@ciamiskab.go.id</p>
+                <p><strong>Telepon:</strong> +62-265-771-XXX</p>
+              </div>
+              <div>
+                <a
+                  class="hub-button"
+                  target="_blank"
+                  href="mailto:info@ciamiskab.go.id"
+                  >Hubungi via Email</a
+                >
+                <br />
+                <a
+                  class="hub-button"
+                  target="_blank"
+                  href="https://wa.me/628551111980"
+                  >Hubungi via Whatsapp</a
+                >
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <footer>
+          <p>© 2026 Monitoring Suhu dan Kelembaban | Kabupaten Ciamis</p>
+          <p>Dibuat dengan dedikasi untuk lingkungan</p>
+        </footer>
+      </main>
+    </div>
+
+    <script>
+      function fetchData() {
+        // Daftar API ThingSpeak yang baru
+        const points = [
+          {
+            id: 1,
+            url: "https://api.thingspeak.com/channels/3223122/feeds/last.json?timezone=Asia%2FJakarta&api_key=NA1SIQL3QD3X4R01",
+          },
+          {
+            id: 2,
+            url: "https://api.thingspeak.com/channels/3223124/feeds/last.json?timezone=Asia%2FJakarta&api_key=3LPBUSBYXXXWUUHH",
+          },
+          {
+            id: 3,
+            url: "https://api.thingspeak.com/channels/3223125/feeds/last.json?timezone=Asia%2FJakarta&api_key=HNTK5GOUF40DH4PK",
+          },
+          {
+            id: 4,
+            url: "https://api.thingspeak.com/channels/3223127/feeds/last.json?timezone=Asia%2FJakarta&api_key=LQWNT772ODADJQFY",
+          },
+        ];
+
+        points.forEach((point) => {
+          fetch(point.url)
+            .then((response) => response.json())
+            .then((data) => {
+              // Mengambil koordinat dari field1 (lat) dan field2 (long)
+              const lat = data.field1;
+              const lon = data.field2;
+
+              // Reverse Geocoding untuk mendapatkan nama jalan/desa
+              fetch(
+                `https://nominatim.openstreetmap.org/reverse?lat=${lat}&lon=${lon}&format=json`
+              )
+                .then((res) => res.json())
+                .then((dataLoc) => {
+                  document.getElementById(`residental${point.id}`).innerText =
+                    dataLoc.address.village ||
+                    dataLoc.address.suburb ||
+                    dataLoc.address.road ||
+                    "Lokasi Ditemukan";
+                  document.getElementById(`lat${point.id}`).innerText = lat;
+                  document.getElementById(`long${point.id}`).innerText = lon;
+                  document.getElementById(
+                    `go-to-maps${point.id}`
+                  ).href = `https://www.google.com/maps?q=${lat},${lon}`;
+                });
+            })
+            .catch((error) => console.error(`Error Titik ${point.id}:`, error));
+        });
+      }
+
+      fetchData();
+
+      // Logika Sidebar
+      const sidebar = document.getElementById("sidebar");
+      const toggleBtn = document.getElementById("toggle-btn");
+      sidebar.classList.toggle("collapsed");
+      document.querySelector("main").classList.toggle("collapsed");
+
+      toggleBtn.addEventListener("click", () => {
+        sidebar.classList.toggle("collapsed");
+        document.querySelector("main").classList.toggle("collapsed");
+      });
+    </script>
+  </body>
+</html>
